@@ -1,6 +1,6 @@
 # FX# FX Signal Pro
 **Developed by CC Marketing Media Group LLC**  
-🌐 Website: [ccmarketingmediagroup11.github.io](https://github.io)
+🌐 Website: [ccmarketingmediagroupllc.github.io](https://github.io)
 
 FX Signal Pro is an educational currency and market prediction desktop application designed to help users analyze market movements and learn trading concepts in a clean, straightforward interface.
 
